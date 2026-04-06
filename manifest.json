@@ -1,0 +1,43 @@
+{
+  "name": "Noctable",
+  "short_name": "Noctable",
+  "description": "Réservez vos soirées et terrains de padel en 30 secondes.",
+  "start_url": "./noctable-padel.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "lang": "fr",
+  "categories": ["lifestyle", "sports", "entertainment"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Réserver Padel",
+      "short_name": "Padel",
+      "description": "Trouver un terrain de padel disponible",
+      "url": "./noctable-padel.html#padel-home",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Mes réservations",
+      "short_name": "Réservations",
+      "description": "Voir mes réservations",
+      "url": "./noctable-padel.html#my-resa",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
